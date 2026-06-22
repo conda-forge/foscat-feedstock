@@ -1,5 +1,5 @@
 {% set name = "foscat" %}
-{% set version = "2026.4.1" %}
+{% set version = "2026.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7d64f9161b6c157da07566064fc022d923b6ebbbe7fcc5fc4a3725c06bfb6ccf
+  sha256: 3d2518fca343143085a51acfd5176433ca07713ea0e9d5b80307cd696737131e
 
 build:
   noarch: python
